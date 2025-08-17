@@ -1,0 +1,769 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+.main{
+  width: 100%;
+  
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+}
+
+
+.navbar {
+  background-color: #111;
+  padding: 15px 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar-brand {
+  color: #ffcc00; 
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.navbar-brand:hover {
+  color: #fff; 
+  text-decoration : none;
+}
+
+.navbar-toggler {
+  border-color: #fff; 
+}
+
+.navbar-toggler-icon {
+  background-color: #fff; 
+}
+
+.navbar-nav .nav-link {
+  margin-left: 10px;
+  color: #fff;
+  font-size: 18px;
+  margin-right: 20px;
+  transition: color 0.3s ease;
+
+}
+
+.navbar-nav .nav-link:hover {
+  color: #f0a500; 
+  background-color: rgba(255, 255, 255, 0.1); 
+  border-radius: 5px;
+
+}
+
+.navbar-nav .active .nav-link {
+  color: #ffcc00; 
+  font-weight: bold;
+  
+}
+/* Optional: Additional hover effects for the entire navbar */
+.navbar:hover {
+  background-color: #222; 
+}
+.hilltop-text{
+  color: white;
+  margin-left: 15px;
+  
+
+}
+.hilltop-text:hover{
+  color: #ff7200;
+  transform: scale(1.1); 
+
+}
+/* Search button styling */
+.book .button {
+  background-color: #ee5e0b; 
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book .button:hover {
+  background-color: #333;
+  color: #e77307; 
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.content{
+  width: 1200px;
+  height: auto;
+  margin: auto;
+  color: #fff;
+  position: relative;
+}
+
+
+
+.content h1{
+  font-family: 'Times New Roman';
+  font-size: 70px;
+  padding-left: 10px;
+  margin-top: 9%;
+  letter-spacing: 2px;
+  text-align: left;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-weight: 10px;
+}
+
+
+
+
+.content span{
+  color: #ff7200;
+  font-size: 100px
+}
+/*slide styling*/
+
+  .slide1 {
+    background-image: url('images/5.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    position: relative; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    height: 100vh; 
+    
+}
+
+@media (max-width: 768px) {
+  .slide1 {
+      background-size: auto; /* Changes to auto to avoid cropping on small screens */
+      background-position: center;
+      padding: 20px; /* Adds some padding to prevent text from getting too close to the edges */
+  }
+}
+
+@media (max-width: 480px) {
+  .slide1 {
+      height: auto; /* Sets height to auto for small screens, so it fits the content */
+      padding: 10px;
+  }
+}
+.slide2 {
+  background-image: url('images/s5.jpg'); 
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat;
+  position: relative; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  height: 100vh; 
+}
+@media (max-width: 768px) {
+  .slide2 {
+      background-size: auto; /* Changes to auto to avoid cropping on small screens */
+      background-position: center;
+      padding: 20px; /* Adds some padding to prevent text from getting too close to the edges */
+  }
+}
+
+@media (max-width: 480px) {
+  .slide2 {
+      height: auto; /* Sets height to auto for small screens, so it fits the content */
+      padding: 10px;
+  }
+}
+
+.slide3 {
+  background-image: url('images/4.jpg'); 
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  position: relative; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  height: 100vh; 
+}
+@media (max-width: 768px) {
+  .slide3 {
+      background-size: auto; 
+      background-position: center;
+      padding: 20px; 
+  }
+}
+
+@media (max-width: 480px) {
+  .slide3 {
+      height: auto; 
+      padding: 10px;
+  }
+}
+
+
+
+  /*about*/
+#about {
+    margin-top: 120px;
+    width: 100%;
+    height: 100vh;
+    background: #f7f5f2;
+    font-family: 'Roboto', sans-serif;
+}
+#about .container{
+    padding-top: 70px;
+  }
+  .heading{
+    text-align: center;
+    margin-bottom: 50px;
+    color: black;
+    font-size: 50px;
+    font-weight: bold;
+  }
+  .heading span{
+    color: #a79d8b;
+    font-size:48px;
+  }
+  #about .card{
+    border-radius: 10px;
+  
+  }
+  #about .card img{
+    border-radius: 10px;
+    height:390px;
+  
+   
+  }
+  #about .card img:hover{
+    transform: scale(1.04); 
+  }
+  
+  h3{
+    color: #cf7610;
+    font-size: 18px;
+    text-align: center;
+    font-weight: 400;
+    font-style: normal;
+    font-family: "Playwrite CU", cursive;
+    margin-top: 10px;
+      
+      
+  }
+  .aboutpar{
+    margin-top: 20px;
+    color: #000;
+    box-shadow: 10px 10px 5px 12px rgb(218, 87, 31);
+    margin-left: 5px;
+
+  }
+  .aboutpar:hover{
+    background-color: #d8893f;
+    
+  }
+  @media screen and (max-width:982px){
+    #about p{
+      font-size: 8px;
+    }
+  }
+  @media screen and (max-width:766px){
+    #about p{
+      font-size: 15px;
+    }
+    #about{
+      height: 120vh;
+    }
+  }
+ 
+  /*MENU SECTION*/
+  .menuu{
+    margin-top: 150px;
+  }
+  
+h1{
+    text-align: center;
+    margin-bottom: 40px;
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+ .para{
+  text-align: center;
+  color:rgb(236, 97, 5);
+  max-width: 100px;
+  margin: 16px auto 0 auto;
+  font-family: cursive;
+ }
+ .sas{
+  margin-top: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+ 
+ 
+ 
+ /* General container settings */
+.tab-pane {
+  padding: 20px;
+  background-color: #f7f7f7; 
+}
+/* --- Nav Pills Custom Colors (override Bootstrap default blue) --- */
+.nav-pills .nav-link {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  color: #333;
+  margin: 0 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #ff7200 !important; /* orange */
+  color: #fff !important;
+  border-color: #ff7200 !important;
+}
+
+.nav-pills .nav-link:hover {
+  color: #ff7200;
+  border-color: #ff7200;
+}
+
+
+/* Menu Item styling */
+.menu-item {
+  background-color: #fff; 
+  border-radius: 10px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden; 
+  margin-bottom: 20px;
+  transition: transform 0.3s ease; 
+}
+
+.menu-item:hover {
+  transform: scale(1.05); 
+}
+
+/* Image Styling */
+.menu-item img {
+  width: 100%; 
+  height: 200px; 
+  object-fit: cover; 
+  border-bottom: 3.5px solid  #ff7200; 
+}
+
+/* Content inside the menu item */
+.menu-item-content {
+  padding: 15px;
+  text-align: center; 
+}
+
+.menu-item-content h5 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333; 
+  margin-bottom: 5px;
+}
+
+.menu-item-content p {
+  font-size: 14px;
+  color: #666; 
+  margin-top: 10px;
+}
+
+/* Price styling */
+.menu-item-content h5:last-of-type {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff7200; 
+  margin-top: 10px;
+}
+
+/* Responsive styling */
+@media (max-width: 767px) {
+  .menu-item img {
+      height: auto; 
+  }
+
+  .menu-item-content {
+      padding: 10px;
+  }
+}
+ /*feauters section*/
+ .features{
+  width: 100%;
+  background: linear-gradient(to top, rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%), url(images/1.jpg);
+  background-position: center;
+  background-size: cover;
+  height: auto;
+  margin-top: 50px;
+}
+.features h1 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color:white;
+  margin-top:30px;
+}
+
+
+.feature {
+  background-color: rgba(255, 255, 255, 0.2); 
+  border-radius: 05px; 
+  padding: 50px;
+  margin-bottom: 30px;
+  margin-left: 20px;
+  margin-right:20px;
+  transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border:  solid white;
+
+}
+.feature:hover {
+  background-color: rgba(255, 255, 255, 0.25); 
+  transform: scale(1.05); 
+}
+
+.feature-icon {
+  font-size: 30px;
+  width: 80px;
+  height: 80px;
+  color: #fff; 
+  margin-bottom:20px;
+  background-color: #df7c1f;
+  display:inline-grid;
+  align-content: center;
+  text-align: center;
+}
+
+.feature h4 {
+  color: #fff; 
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.paraa {
+  color: #ddd; 
+  font-size: 16px;
+  margin-top:4px;
+  margin-bottom: 2px;
+}
+ 
+
+
+
+
+
+/* Team Section Styling */
+.team {
+  background-color: #f9f9f9;
+  padding: 60px 0;
+  text-align: center;
+  font-family: 'Roboto', sans-serif;
+  margin-top: 70px;
+}
+
+.team h2 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 50px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.team .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.team .row {
+  display: flex;
+  justify-content: space-around;
+}
+
+.team .team-cards {
+  background-color: #fff;
+  border-radius: 60px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.team .team-cards:hover {
+  transform: translateY(-10px);
+}
+
+.team .team-cards img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-bottom: 5px solid black;
+}
+
+.team .team-content {
+  padding: 20px;
+}
+
+.team .team-content h5 {
+  font-size: 24px;
+  color: #e9830f;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.team .team-content .team-about {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 0;
+}
+
+
+
+/* Container styling */
+.review {
+  padding: 60px 0;
+  background-color: #f9f9f9;
+}
+
+.review h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Row styling */
+.review .row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Reviews Box styling */
+.review .reveiews {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.review .reveiews p {
+  font-size: 16px;
+  color: #555;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.review .reveiews h5 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+.review .reveiews:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+ background-color: #d8893f;
+
+}
+
+/*book table styling*/
+/* Styling for the book a table section */
+.bookatable {
+  background-color: white;
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 20vh;
+
+}
+
+/* Centering the form */
+.bookatable .container {
+  background-color:black;
+  
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: rgba(255, 140, 0, 0.5) 5px 5px,   /* Darker Orange */
+  rgba(255, 165, 0, 0.4) 10px 10px, /* Brighter Orange */
+  rgba(255, 215, 0, 0.3) 15px 15px, /* Gold */
+  rgba(255, 223, 107, 0.2) 20px 20px, /* Soft Gold */
+  rgba(255, 239, 179, 0.1) 25px 25px; /* Light Gold */
+
+
+  max-width: 550px; 
+  text-align: center;
+}
+
+/* Center form elements inside */
+.bookatable .formm {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+/* Heading styling */
+.bookatable h1 {
+  font-size: 36px;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+/* Form input styling */
+.bookatable input, .bookatable textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.9); 
+  
+  transition: all 0.3s ease-in-out;
+}
+
+.bookatable input::placeholder, .bookatable textarea::placeholder {
+  color: #999;
+}
+
+.bookatable input:focus, .bookatable textarea:focus {
+  background-color: #fff;
+  border-color: #db5d09; 
+  box-shadow: 0 0 5px rgba(206, 117, 15, 0.5); 
+}
+/* Button styling */
+.bookatable .btnn {
+  background-color: #c95716; 
+  color: black;
+  padding: 12px 25px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+  text-transform: uppercase;
+  font-weight: 600;
+  border-radius: 50px;
+  border: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  width: 100%;
+}
+
+.bookatable .btnn:hover {
+  background-color:white; 
+  box-shadow: 0 4px 15px rgba(228, 226, 220, 0.3);
+}
+
+/* Footer full width */
+.footer {
+    width: 100%;
+    background-image: url('images/h.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 60px 0;
+    position: relative;
+}
+
+.footer-overlay {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 40px 0;
+}
+
+.footer-content {
+    width: 100%;
+    max-width: 5000px; /* content width */
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.footer h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.footer p {
+    font-size: 16px;
+    color: #ddd;
+    line-height: 1.7;
+}
+
+.footer a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #ff7200;
+}
+
+.footer .text-center p {
+    color: #fff;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .footer-content {
+        max-width: 100%; 
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-content .row {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}
+
+
+
+
+
+/*top button styling*/
+#myBtn {
+  display: none; 
+  position: fixed;
+  bottom: 30px; 
+  right: 20px; 
+  z-index: 99; 
+  border: none; 
+  outline: none; 
+  background-color: red;
+  color: white; 
+  cursor: pointer; 
+  padding: 15px; 
+  border-radius: 10px; 
+  font-size: 18px;
+}
+
+#myBtn:hover {
+  background-color: #555; 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
