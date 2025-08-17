@@ -575,27 +575,20 @@ h1{
 /* Styling for the book a table section */
 .bookatable {
   background-color: white;
-  padding: 80px 0;
+  padding: 50px 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 20vh;
+  min-height: 8vh;
+  margin-top: 0px;
 
 }
 
 /* Centering the form */
 .bookatable .container {
   background-color:black;
-  
   padding: 40px;
   border-radius: 10px;
-  box-shadow: rgba(255, 140, 0, 0.5) 5px 5px,   /* Darker Orange */
-  rgba(255, 165, 0, 0.4) 10px 10px, /* Brighter Orange */
-  rgba(255, 215, 0, 0.3) 15px 15px, /* Gold */
-  rgba(255, 223, 107, 0.2) 20px 20px, /* Soft Gold */
-  rgba(255, 239, 179, 0.1) 25px 25px; /* Light Gold */
-
-
   max-width: 550px; 
   text-align: center;
 }
@@ -617,6 +610,9 @@ h1{
   letter-spacing: 2px;
   margin-bottom: 30px;
   color: #fff;
+}
+.subtitle{
+  color: white;
 }
 
 /* Form input styling */
